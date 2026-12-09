@@ -1,30 +1,30 @@
 class Agentswap < Formula
   desc "Switch between multiple accounts of AI coding agents"
   homepage "https://github.com/WellWells/agentswap"
-  version "1.2.2"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/WellWells/agentswap/releases/download/v1.2.2/agentswap_darwin_arm64.tar.gz"
-      sha256 "e51dd2665f87015656e6d28ca2605a701cb978f8f15659f921d429b49c6784a2"
+      url "https://github.com/WellWells/agentswap/releases/download/v1.3.0/agentswap_darwin_arm64.tar.gz"
+      sha256 "cd3883823cd6b86f691ed1a497466cb564bd7fb29b1afc8824602b34cbcd1db9"
     end
 
     on_intel do
-      url "https://github.com/WellWells/agentswap/releases/download/v1.2.2/agentswap_darwin_amd64.tar.gz"
-      sha256 "231bf1c4578d75a1ac454796b66d3912876df73427a49c99ae8d8fb2ead3c361"
+      url "https://github.com/WellWells/agentswap/releases/download/v1.3.0/agentswap_darwin_amd64.tar.gz"
+      sha256 "50a4ece1d441f5c9fd989ebb26cf39c22f5b7a65f9d03ce5a021e76cc8d89a5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WellWells/agentswap/releases/download/v1.2.2/agentswap_linux_arm64.tar.gz"
-      sha256 "c3937211f914cb904ba40d46f8ce638e1778a9833db8a8d5c386b60515036878"
+      url "https://github.com/WellWells/agentswap/releases/download/v1.3.0/agentswap_linux_arm64.tar.gz"
+      sha256 "bdda539faf1bd476279d0d372389a8e9da6717810ab6aaac8839ac29e605a55f"
     end
 
     on_intel do
-      url "https://github.com/WellWells/agentswap/releases/download/v1.2.2/agentswap_linux_amd64.tar.gz"
-      sha256 "39feab24c92eff4f468168d7fed42ec0fddd15200bc8ba01e3aba3b4639eb7e0"
+      url "https://github.com/WellWells/agentswap/releases/download/v1.3.0/agentswap_linux_amd64.tar.gz"
+      sha256 "89644e93622f109407b878d1888276e6c1fa449c265c137c87dc4d537afda026"
     end
   end
 
